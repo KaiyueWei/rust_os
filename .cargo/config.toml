@@ -1,0 +1,8 @@
+#linker flags
+[target.thumbv7em-none-eabihf]
+rustflags = [
+	# Pass the entry point and linking flags
+	"-C", "link-arg=-e__start",
+	"-C", "link-arg=-static",
+	"-C", "link-arg= -nostartfiles",
+]
